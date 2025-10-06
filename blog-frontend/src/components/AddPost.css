@@ -1,0 +1,103 @@
+/* Add Post Form - Responsive Design */
+.add-post-form {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 100%;
+}
+
+.add-post-form h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+  color: #1f2937;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Form input styling */
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  margin-bottom: 1.25rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f9fafb;
+  transition: all 0.2s ease-in-out;
+  font-family: inherit;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: #3b82f6;
+  outline: none;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Submit button styling */
+.submit-button {
+  width: 100%;
+  padding: 0.875rem 1.5rem;
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.submit-button:hover {
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.submit-button:active {
+  transform: translateY(0);
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .add-post-form {
+    padding: 2.5rem;
+    margin-bottom: 0;
+  }
+  
+  .add-post-form h2 {
+    font-size: 2rem;
+  }
+  
+  .form-input,
+  .form-textarea {
+    padding: 1rem 1.25rem;
+    font-size: 1.05rem;
+  }
+  
+  .form-textarea {
+    min-height: 140px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .add-post-form {
+    padding: 3rem;
+  }
+  
+  .add-post-form h2 {
+    font-size: 2.25rem;
+  }
+}
